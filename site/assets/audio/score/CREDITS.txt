@@ -1,0 +1,22 @@
+微缩奇遇 · V0.15.9
+A–E 区探索配乐《蜗牛经过的下午》。使用项目制作的 6/8 拍立体声循环版。木管与弦乐拨奏使用系统乐器音色，钢琴、竖琴及弓弦采样来源见下。
+
+Recorded bowed strings: VS Chamber Orchestra 2 Community Edition.
+Recorded by Sam Gossner and Simon Dalzell. Sample cutting by Elan Hickler /
+Soundemote. Published by Versilian Studios under CC0 1.0.
+https://versilian-studios.com/vsco-community/
+https://github.com/sgossner/VSCO-2-CE
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Piano, harp and xylophone: tonejs-instruments, Nicholaus P. Brosowsky.
+Original samples credited by the distributor to VSO2 (Versilian Studios).
+The distributed sample set is licensed under CC BY 3.0.
+https://github.com/nbrosowsky/tonejs-instruments
+https://github.com/nbrosowsky/tonejs-instruments/blob/master/sample-source-info.txt
+https://github.com/nbrosowsky/tonejs-instruments/blob/master/LICENSE.md
+https://creativecommons.org/licenses/by/3.0/
+
+Modifications: source recordings were trimmed, pitch-shifted, envelope-shaped,
+panned, and mixed into original stereo performances. Sample credits also apply to home.m4a and the sampled interaction cues.
+
+flower-coda.m4a · 《蜗牛经过的下午》终章变奏。采用原曲母带片段，叠加上述钢琴、竖琴、大提琴和小提琴采样。
