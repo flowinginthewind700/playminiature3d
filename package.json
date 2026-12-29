@@ -1,0 +1,12 @@
+{
+  "name": "playminiature3d",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node serve.mjs site 5173 /playminiature3d/",
+    "build": "node build.mjs",
+    "preview": "node serve.mjs dist 4173 /playminiature3d/"
+  }
+}

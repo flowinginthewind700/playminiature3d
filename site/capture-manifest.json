@@ -1,0 +1,1844 @@
+{
+  "version": 1,
+  "origin": "https://www.playminiature3d.com",
+  "capturedAt": "2026-12-29T07:34:00.518Z",
+  "totalIncludedBytes": 395370981,
+  "includedFiles": 152,
+  "skippedFiles": 19,
+  "records": [
+    {
+      "path": "assets/AdventureView-CTfKcJgy.js",
+      "status": 200,
+      "included": true,
+      "bytes": 716195,
+      "sha256": "c3505d1b1d8c47cf3abdd05350cf8ae0503515d7f530180b339f5bd1c8f55eb5",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/AssetPreview-B1RIkggD.js",
+      "status": 200,
+      "included": true,
+      "bytes": 8201,
+      "sha256": "f5cb13474b6c1845f3e3de063f8e2e041bffc8beb64c711c286bdcebbf1ac3f1",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/birds_dawn.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 276782,
+      "sha256": "924f47467bf4f68f06f7814d7d75f21d40a41d929b5d2678f49fcf0f065ec69f",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/crickets.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 293078,
+      "sha256": "22b8a0eb03c5fa20460da891a908e4db281700ca352228bc9dccb7bb3add2845",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/crowd.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 267107,
+      "sha256": "0147682b3edbcdeeec408d6dd51c105ed711bbb385d45a75351230989b756cf0",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/leaves.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 162945,
+      "sha256": "3356fa5f1c8122d89fdf2d9f840abea08c4873d8939d5952695c3fad8752f6af",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/stream_brook.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 377838,
+      "sha256": "7b4d8a3a9851402093319b3a3c8d76faf6422eee89dffe5a0e9ead65fa0044e1",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/waves_calm.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 276944,
+      "sha256": "5f3d2df706c43d27f11eb75b447d260df3ef644db7c97054f22f368dbf36fd45",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/wheel.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 280621,
+      "sha256": "ae317e01577cfc5e6f3c6abedde0606fa8233837c86e4152b02bb8e10816fecb",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/ambience/wind.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 188565,
+      "sha256": "95d87798855611aeb1bc4bd31511b2ad4e4f3039980bbadbfa5366ffadcdb965",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/beam.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 18646,
+      "sha256": "c1bb45178907930f8d17135008ad4e6fbc241998cc4e6aba472db613b26954a3",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/friend.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 27322,
+      "sha256": "c590387b6bd8b7577ad03967a1e4b6366b8185860d0dcea18eba15de0b64933b",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/gear.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 10321,
+      "sha256": "99d0831e592d62b46b21eab3497c2a1cd17dc16bd99debde70321ae841961476",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/goodbye.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 54599,
+      "sha256": "1d11f44e4df0519bdfcb7d0f6bfe438a886f3724be973326dd6c0698d696c4f8",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/growth.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 46115,
+      "sha256": "6b973de234c491225dea330553287e501442bdbdde3886619c376fbf0294cb54",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/latch.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 9696,
+      "sha256": "a7a5e96d7b81770752eb8b5d5326ab026296b555f3a99ac57bf7f9f80eff4e30",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/leaf-1.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 12405,
+      "sha256": "490d08aa40feb7de8d2df20d1061f3ac8aa8d7ea51ec6433ac5d29d37d4b97c9",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/light.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 27716,
+      "sha256": "abd50bfb9734db4bd8206bf855177e7c79c3a65a19eb4937bf333f3afda742cd",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/metal.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 13229,
+      "sha256": "f52394458c817404a0779e6891afbf26c510b81ac754f67f17d4951c85428121",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/pot.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 30715,
+      "sha256": "40a7627728c1e4d3b03504856185933c396449ca6c47af15a8137f8467f90265",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/resolve.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 54126,
+      "sha256": "5d660928965456ce05c01cc08a435c9e1ab94bc5408d62cf3d3c290acc44135d",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/seed-gather.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 23264,
+      "sha256": "ed5c5c2f836f389bd886b11dc90d54983fa098290ac562dd026aab8bfcae5fbf",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/snail-1.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 9860,
+      "sha256": "294d957fe3522836a9c18173ae94c2724f095d041d29d4528937975cc40e8a98",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/snail-2.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 19779,
+      "sha256": "552bf221d3e8f21c2bab10c2d6302aea2a3ecc87df6f1981d65d7cc15edf853b",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/soil-1.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 8336,
+      "sha256": "300ccf324fa4aa3070dc503e3dd06171c05982471eda94c6f4f0d06e8f712abf",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/steps-grass.wav",
+      "status": 200,
+      "included": true,
+      "bytes": 76844,
+      "sha256": "8abe2976df10211b2550dbcf520991bc5cd51d767ca0dba9c483a5ee003895fb",
+      "contentType": "audio/wave",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/steps-soil.wav",
+      "status": 200,
+      "included": true,
+      "bytes": 76844,
+      "sha256": "02c039e625a0949efcdbc06117ebdc246d20b505a66e372c251fcd2e51b6d919",
+      "contentType": "audio/wave",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/steps-stone.wav",
+      "status": 200,
+      "included": true,
+      "bytes": 76844,
+      "sha256": "7848c56a160c34e8f4b24961fc1dc3b4d630d32ff836703ed6a718f61c6fd6bc",
+      "contentType": "audio/wave",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/steps-wood.wav",
+      "status": 200,
+      "included": true,
+      "bytes": 76844,
+      "sha256": "fc253f390ee0f5d8dcc1720d0576fc1a367c8348ce31aaaa084e7cd56bff7615",
+      "contentType": "audio/wave",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/touch.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 12801,
+      "sha256": "910094c7d7588a57cef3d6e0011177a7b3cb11f26a97afe1a5dbf28bb7ecb868",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/water.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 17962,
+      "sha256": "990d019e11893f6e89d7b236b02b6a46baa01c553394c6a15acfce796a4356ae",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/foley/wrap.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 12802,
+      "sha256": "33e5b558131a214631c4a9eed4d863e834c4de55cb4dad0e4091de5e923909ca",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/score/CREDITS.txt",
+      "status": 200,
+      "included": true,
+      "bytes": 1362,
+      "sha256": "be6c616bb59129fca131aed08b8279c1535695cce0195e2ea63f9d9f18bf8bae",
+      "contentType": "text/plain; charset=utf-8",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/score/flower-coda.m4a",
+      "status": 200,
+      "included": true,
+      "bytes": 325378,
+      "sha256": "d34551af11e1cf7b0dded59fc9a132026eb281ddf7b1061cc420b57a2f79c516",
+      "contentType": "audio/mp4",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/score/home.m4a",
+      "status": 200,
+      "included": true,
+      "bytes": 1641238,
+      "sha256": "3875e22c470703a29b946c6cf8fc08434a98d06900e1f33790f570084666b08a",
+      "contentType": "audio/mp4",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/audio/score/snail-afternoon.ogg",
+      "status": 200,
+      "included": true,
+      "bytes": 3128903,
+      "sha256": "fc1a121e70217f9705487bbb01d58fed9bae99273d1449fb804a54532fd5b877",
+      "contentType": "audio/ogg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/awning_cottage.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 15579768,
+      "sha256": "11bb34b5c042f1171f567c8f3aea4ab1787762a48c18e9147d5f06fcfb4e2e8c",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/buildings/brook_cottage.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/buildings/greenhouse.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 7109724,
+      "sha256": "0f1bf1c1159ae792a07c5e24952b3109abd2866f2ecf34bb631bf769ff64fa40",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/buildings/matchbox_store.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 7332640,
+      "sha256": "d8f4c077d1e3523577d33c79e62a2aaf542d5df07c25092dcfaa051e22cfa6a2",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/buildings/spool_workshop.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 7457460,
+      "sha256": "fcf2feb5490d903faf6387854392d62b7d19c9ac2894cb0ebdc7079dbee042bf",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/buildings/street/acorn_lantern-geometry.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 386636,
+      "sha256": "f7ff364ef5cc0a3fdae1a813309e755f4301bcd3dadc5e638a31e4ef3cbbbc6b",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/street/matchbox_store.bc1.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1520068,
+      "sha256": "e9b22617828d93bbbe0efc60ae2afb7583a83e159a4071fcae76be10d09d42b8",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/street/matchbox_store.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1083216,
+      "sha256": "df8808edf33426bf5117d3b1c7e6bbab1bb56a6e052cfbcf2e0506769b8a741c",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/street/teapot_inn.bc1.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1534280,
+      "sha256": "1c1bceaaa9f36347121101ef8c6847471c76ec6a166afa10bfbc77599d438a00",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/street/teapot_inn.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1088132,
+      "sha256": "857311fb1248f5019d4392a579c02a82a9ad47974ad433f26906b33e6fb84440",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/street/village_market-geometry.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1632288,
+      "sha256": "1ff5ef6858ceea14cbda1e42e5f1e66678e5c3b239f2b8e61af2b8f2f52439e7",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/buildings/teapot_inn.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 7205068,
+      "sha256": "ce1749ea363c1d3f336243a4be8c515443ea97c6a5914e123192c060215e1969",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/buildings/village_market.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 29802528,
+      "sha256": "c0bf8aecc02a7680466db4f09bd663fa2ddfd5401f2f8cc90860f722ab81eca5",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/characters/heroine.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 5635640,
+      "sha256": "aad2eb620b2f390d87e0835d612d3c96d114fba08a71d2048b0206909894828d",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/amber_bee.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1934680,
+      "sha256": "4f273fccf696fa6ccba9c38d5876da700da9bdcdce76b23ed8cb57f3a3c5b9cf",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/blue_butterfly.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1856180,
+      "sha256": "b17056d3f9e917d33a44f5bed9ef2dc1e39bbf9b72d6fa485246f147515ce2ef",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/brook_frog.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4225928,
+      "sha256": "28ee3a01571ec97f2edf3109c12702bdea63dec60578b626810315be3df9e9ea",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/butterfly.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3086392,
+      "sha256": "529082466dca7702242eb18f9ff96ecab88173fa00e86708b59ad83111417b66",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/garden_bee.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2537628,
+      "sha256": "34b4e5f230652702da1f5843443ff0849bfda323e91fa4a1a3708da07271a7e7",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/mouse_animated.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 5617032,
+      "sha256": "a7db5ab95f52d1188a9988054c0196e7c3eace2fb5df05d5ddabf47cbbf5bc0b",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/mouse_resident.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3815284,
+      "sha256": "65f35ac002b0d90c9407c5299082c42865a0455ab3fea4e1cd1fad8b142ceed5",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/pond_dragonfly.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 8577636,
+      "sha256": "54af009eaa7e9c38db75417cc257fb2b045b6971b61fa0d50a20737fe30b0187",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/pond_frog_variant.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2171096,
+      "sha256": "442898cf9601ad3797a2cff308402beead167c86a048e3014020dc5074730ca5",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/reed_dragonfly.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2117408,
+      "sha256": "f714e9f4b2f997a0b0fb64079a0862f9772112fa7b144f877bc9a5f1472ef49e",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/creatures/saddled_snail.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 14010404,
+      "sha256": "95337f8b263033e0ceeaf472e8f670257fde3a11a06a25a160086b93d476fb98",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/DragonflyRig-C32VaCYO.js",
+      "status": 200,
+      "included": true,
+      "bytes": 23849,
+      "sha256": "5f80ae97c03b0fec82ec36bda8cf8416a45422ab681b50d9437ce85f75db4e9b",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/AssetPreview-B1RIkggD.js",
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/acorn_lantern.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 17773428,
+      "sha256": "157f4bb24285e609a519c3c51b7555ff697cb249fb06baafe2db609d828e264c",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/ancient_oak.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 10343372,
+      "sha256": "162dc0ba6865262e3dcd42b579d339d86faece0637deb7b9496a92eac7b23b0a",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/authored_timber_bridge.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 5543252,
+      "sha256": "bbc10ad2470482144df7fb3e021a75e712e688bf98f7b824e369ee53d8b148ef",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/authored_vine_bridge.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 5368860,
+      "sha256": "6ffa94651efd0061885e48f0804f7e49f62044fbac963b44bf3194164f818bc5",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/bent_oak.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 9598432,
+      "sha256": "e3f7237578c21dac6bc0120cdd9f60404ef3856a77ed569bd71ec3e2927d68fa",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/broken_pot.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 6274240,
+      "sha256": "a3b9a3d9070f7f01aa925c2c3edf5bd063f98605252a5edced3d4a2b4b0d3b07",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/canyon_bellflower.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/canyon_lookout.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4140344,
+      "sha256": "62af6d95cc1ec9a8d98c0e435d7f197c4073af95452772418616c9e4238f4836",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/canyon_moss_outcrop.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1650520,
+      "sha256": "cbb8bf21abb8230b03a56757586f320c36d396d967f7f9aeb5bd3f54e3da39ac",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/canyon_mushroom.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 10105848,
+      "sha256": "be8eb41ca4551ea0d76ff0f5d7fafb8dafc17b2522d03cac197ec3b2e6666f93",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/corner_cliff.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/court_root_gateway.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 10052624,
+      "sha256": "af02b256039fe8737079da4e7e0702f9a6bd10de54bd41b42bb6ebbd95cf9c75",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/dandelion_kit.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/dandelion_parachute.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1279368,
+      "sha256": "36ed634fc4f81f5b64e1801533f7ca9ccc620583c03a154872935a864129b7ca",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/exposed_root.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/fungal_log.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/garden_stone_window.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1617020,
+      "sha256": "a89867375ddc7fe0784ab85903202eb14e560948656dd998738a182ccc75efaa",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/garden_tree_01.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3791500,
+      "sha256": "cb290cc670c7637e0cfc5f676ff2a03907b02b4caac86cb07e5951a1dceb6dc6",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/garden_tree_02.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3848768,
+      "sha256": "4707c54daa5a19337270ffabf5ee30cc33444704dc3ec997daa5f1f2f140004a",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/garden_tree_03.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3945588,
+      "sha256": "b7da05cf99808d2ce7dede52349f8c9284eb079ec05570702bb1323bf13ac122",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/garden_tree_04.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3640072,
+      "sha256": "bf0a1c9e4291ceeec1759199f4902e9f28ca4f38308514a33c455a097b7b62b6",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/garden_tree_05.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3989992,
+      "sha256": "b30367d23f8e1d517d2a5b911c3e969c9096c7690541274a02a9830a9cf795f1",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/grass_strata_shoulder_authored.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4084540,
+      "sha256": "a5957d63930e4fa67f1ac97a56b754c46cf25083b4e867a2ff2145faec5c3ffb",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/guide_pavilion_kit.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2899892,
+      "sha256": "7298eae44e47bfbae8761e2a484bb9b3de62178ecf22124138e3a863030efcad",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/moss_turret.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/mossy_rock.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4530240,
+      "sha256": "08f0be4c05202f62e3f54857a1a8d9070eec91af1701c5e6adb8cb2499fedc61",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/reed_root_bank_authored.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3227408,
+      "sha256": "61e8810c0fe6dc07e674c4c118b9d71d984916ca0189d0ccd6ef5c925f74d38c",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/rock_ledge.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/root_arch.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/rooted_terrace.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/storybook_bridge.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 17172280,
+      "sha256": "82343f631698e6966e69415dabc35c98552c654cd55a7c929c3575dc643a7df2",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/vertical_cliff.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/environment/watering_can.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4363496,
+      "sha256": "14e46623b3e2cb5b4ce0430cd18b38e262bef20a8baea91c5caf9d10d063d73d",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/films/opening.mp4",
+      "status": 200,
+      "included": true,
+      "bytes": 12780241,
+      "sha256": "2116d9f5b654ee97d6821e4a316cd72bdfbc55c2363fc01fce33e625e34bebfa",
+      "contentType": "video/mp4",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/films/return-home.mp4",
+      "status": 200,
+      "included": true,
+      "bytes": 12856631,
+      "sha256": "ef3cfd5f59bbf3b3fa378f10c1e17a2a99aafaa2bcca0a94ab4f1d1f7e353d4a",
+      "contentType": "video/mp4",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/films/return-last.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 121984,
+      "sha256": "d41514d1ad076b73ff65aa404a2ba25158b966098076f1915ff12889ab2caef0",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/index-D8J9B0Ml.js",
+      "status": 200,
+      "included": true,
+      "bytes": 133056,
+      "sha256": "a6dda73a2c78a8b0bd987e0d7f330a630962ffd1efe8a52fdb0da9f030d38881",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "path": "assets/index-DVzDV1Qk.css",
+      "status": 200,
+      "included": true,
+      "bytes": 30046,
+      "sha256": "ad4fcd797c559f2840ed59c0082fa9317ee74ba344a61abcb3176d5c9e7b8ccc",
+      "contentType": "text/css; charset=utf-8",
+      "referencedBy": [
+        "index.html"
+      ]
+    },
+    {
+      "path": "assets/mechanisms/curled_leaf.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2362296,
+      "sha256": "f8e67bb9590ee2e745fa16e995921be0be91278cc252ad8e36f34cae602d2f67",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/mechanisms/life_flower_bud.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3080768,
+      "sha256": "0348b58c083cebdca92c01e3290520784fb97e874fd43e990c1a337ac23038ae",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/mechanisms/life_flower.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4114328,
+      "sha256": "aa537a828af08cfffed2288751654af2d92cb11bd2b86b4f0cf02b563849718c",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/mechanisms/mushroom_lift.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4372780,
+      "sha256": "62db975db06d1a8833eb0a126d7acdbf18c80e8e1c40a5297c23af7eaf4c0178",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/mechanisms/unfolded_leaf.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2672192,
+      "sha256": "fdbb827ce240e1245dded5be61089a63e59639207a88854eec0ea5b9b56fe323",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/mechanisms/vine_bridge.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3554536,
+      "sha256": "b42f993b156b5354b752f5c522b36dc11da70af343d3259fe782618209825edc",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/bellflower_bank.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/bellflower.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1641576,
+      "sha256": "4be0c10ba1931bc6275bf9273a3ed5f658293a62fa6af488189ae82a61c5ea32",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/bent_grass.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 255340,
+      "sha256": "3014e96dd1ee532c2aae9b1a0c5f5216393c92daf353e17a94c589a006984ad8",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/broadleaf_colony.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 4772644,
+      "sha256": "e78b5b00722a6249f08a5227f586a7819cc8ca7f746f4252dd82dddb56938438",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/cattails_botanical.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 209304,
+      "sha256": "b4bbc7ca5d93197a5cfc84844ab9da58d566dcefe0535e6496feb0eb2a4ff8bc",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/clover.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2091768,
+      "sha256": "de1fc464d50abb3dcb751b9eeb20f2ad931662d908a400ab016f506d06b32bcd",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/creeping_meadow.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/energy_flower.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 16490376,
+      "sha256": "385c5d96f078b1b51300834ddb12fa77838f3832a944ace5027eb3858dbb13db",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/fern_understory.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/fern.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1996904,
+      "sha256": "b5a0812cbeab2e461751a9349d486eca6644a06c8cb51b4d11eedf4b0bf70565",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/floating_lily_pad_botanical.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 74100,
+      "sha256": "f957e6badc31f9a06cfb3a1f5049819751837e7c22b207f7b203d87e7765e8e9",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/flowering_shrub.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/hazel_leaf_shelter_authored.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2649868,
+      "sha256": "3b2ca6306ff49d591d09093a5015fdd14863819d7bd53456af48f4bb8b22497a",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/magnolia_petal_authored.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1215400,
+      "sha256": "e3b4eca1a3ee9aa1320acb0f24588523484c8dacdb31015e4e6e12ac28f99fe0",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/meadow_clover.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 769188,
+      "sha256": "b3285512f558ba08cc92185b0a0e0fd975b150fbde61155d4c22f07d844c7546",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/meadow_yellow_flower.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1489316,
+      "sha256": "d2b6da5e51278430de25cb1e9a7e49c86cf15da112eb92da808f141c8ae6a594",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/mixed_meadow.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/seeded_grass.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 538820,
+      "sha256": "80fa794bca9ce559f43ab4bf0b41e13d790ff27be1553a068362e331bc235797",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/standing_lotus_leaf_botanical.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 85760,
+      "sha256": "14d31e28ed19736cec511c2df674cd50c89bd42f6c5052ffb4d3bd45316d7197",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/tall_broadleaf.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1451180,
+      "sha256": "8e3b1096b3de602df329c43caaa5a30e7ff8a5fe2d29e9fe68b6a0f48fb9f6fc",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/touch_flower.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1745340,
+      "sha256": "8ed1d8f1ff4a27e95962618b268e90c48f9211e0224263d0c6198e1f262e7ccd",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/towering_broadleaf.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1331552,
+      "sha256": "71d0c2b913d8872b6cf910a19c6bc64ca049446d9fd22581c6bc255264c28887",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/water_lily_botanical.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 1243140,
+      "sha256": "fcf8394d82d203b2de36654f694be2556832cda727cbc673e4f46d9d9c32458a",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/wetland-tissue.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 421685,
+      "sha256": "fb56a8b790c2e2ed7da9bfc7c1c01f7c85084d7280b2e32b9a9ba184854493bf",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "assets/plants/cattails_botanical.glb",
+        "assets/plants/floating_lily_pad_botanical.glb",
+        "assets/plants/standing_lotus_leaf_botanical.glb",
+        "assets/plants/water_lily_botanical.glb"
+      ]
+    },
+    {
+      "path": "assets/plants/woodland_fern.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 446292,
+      "sha256": "995f6b89feff1b55ee5515318fbb8eee2ae46aaa3a6ee981db413929d3a7f16b",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/woodland_groundcover.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/plants/woodland_mushrooms.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/props/flower_trellis.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2891828,
+      "sha256": "6b70b8aff4bb9facaec38dc2ff1f4111f08e2a4c5d5432519ebd2f0a2db35e4e",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/props/seedling_bench.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3041588,
+      "sha256": "2f6a204ba3db744663ca11e1720e111cc1b9b878f9538c3afc2c3f6b798e0cfe",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/props/seedling_coldframe.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 3181404,
+      "sha256": "1596902460cbe72764af98327e3bf03b0aac117ef34d773888628c5b61f15671",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/props/wheelwright_stall.glb",
+      "status": 404,
+      "included": false,
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/skipJourneyTask-B06F4iTn.js",
+      "status": 200,
+      "included": true,
+      "bytes": 2549,
+      "sha256": "f5d5b79e3fcd520cd6a89bf6883af2e40a8d9f284bbb94e0698659f478d825f3",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/AdventureView-CTfKcJgy.js"
+      ]
+    },
+    {
+      "path": "assets/surfaceFinish-HKp4G5CM.js",
+      "status": 200,
+      "included": true,
+      "bytes": 4819,
+      "sha256": "0afbdd0645037368d057bf0f4216dc20010c20c62a6a505280fcbd13a6881e6a",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/AssetPreview-B1RIkggD.js",
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/surfaces/canyon-cuticle.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 243396,
+      "sha256": "517b95e30b22c50dac1c70d7bac707453560857c0d6afad523e6c7440bd5707f",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/corolla-tissue.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 320666,
+      "sha256": "4688f3f4a88172b1487b9d57be476e9182f9aa8338a4321975cdb0bd85894648",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/cut-banks.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 970940,
+      "sha256": "d9aa8eddf425912a3602cb1a1c19e54322e111ff43e7ea52ebc38a973cb5be90",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/earth-fabric.png",
+      "status": 200,
+      "included": true,
+      "bytes": 518536,
+      "sha256": "b10d939cbb333bdefa2c726ebc9969a8899119b36a3951c6b52140327ed638d1",
+      "contentType": "image/png",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/garden-relief.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 579310,
+      "sha256": "a6f1f7abece1ac801a69a59a7f5a751b5f13bff623631186fbf8aec43c27a52a",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/lamina-veins.png",
+      "status": 200,
+      "included": true,
+      "bytes": 47557,
+      "sha256": "564dbab58905df9b92079f90eae80e432fcbb8a2311bb5bc0a1c5793bc1f6d43",
+      "contentType": "image/png",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/leaf-tissue.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 507732,
+      "sha256": "51f19690b5a78299144eb78c4fc29e95d8c7682997d4a55334b9b4f08553a8d9",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/magnolia-petal.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 271076,
+      "sha256": "8c9149dc905dc7bf41140814c3aca09064449fd4e5b5d0d2e941b5c249c06bc2",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/pot-bisque.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 180451,
+      "sha256": "a52efde4701838692d39608f86a6dbe9b8a2c014cd42f8bd8307a067d3471035",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/pot-canopy.png",
+      "status": 200,
+      "included": true,
+      "bytes": 65777,
+      "sha256": "d0448fad2274c74a972c2d5fa250d78a9e3329dc9522dc742f7820ec61b92c1a",
+      "contentType": "image/png",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/pot-moss.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 171813,
+      "sha256": "559fbf1f5b9cbdc2a26398d3aec69c6927ea3e57f1d2865d492a60db099c44a5",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/pot-pore.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 350231,
+      "sha256": "2966cfc55bc25e021559d073fe360bd7264795ebcfd7cfb0ffa19f0c986f660c",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/ridge-understory.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 12727,
+      "sha256": "f791be9ede4367a4c5563f19e8b5be4f8c761447dccbea23915cd677a2ff0214",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/ruin-hazel.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 213852,
+      "sha256": "946b0126bdc4ae820e87b2d016a29214a498c9fd89d35bbb0c8463fff3686559",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/ruin-leaf.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 199530,
+      "sha256": "5845481c15932516ff06a633e3878d32a79189eedcc21aa3194a510fdcf8c8f4",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/ruin-soil.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 721510,
+      "sha256": "cf6e292795742bbb2ab4af16fe2ff5cdd53816c9277183279451ffa890e027a9",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/sill-compost.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 129446,
+      "sha256": "6f08415ef7165f447c7c32a103f08b98150bf0a2059b822c07c5ec727ed72699",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/sill-linen.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 184234,
+      "sha256": "0c54e92de2d25d4a293823f9fc896d0b79bf9ade35ecbeea1f3df7436ecdca6c",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/sill-oak.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 167982,
+      "sha256": "563d66cba14742e92d893f3d197d96e31bfd10036a045ec6640891a326b757c2",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/town-craft.png",
+      "status": 200,
+      "included": true,
+      "bytes": 3896945,
+      "sha256": "7be3be56203fe58b64eb97dd2740eca89d9b3f99a23317e94b2f75cfac0e03aa",
+      "contentType": "image/png",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/town-forest-rim.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 173164,
+      "sha256": "2e650d3022f10b56a8509797ba9bf8f384339c2bfc56688ed6dc84d3755d10ad",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/town-mountain-horizon.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 296520,
+      "sha256": "011e633db0533984b561ada536b18a3830e7019768ddb3726081a8b8141263ab",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/town-quarried-stone.jpg",
+      "status": 200,
+      "included": true,
+      "bytes": 97940,
+      "sha256": "e4f5939853bbe605ddc19aec33a98ff350307d0b1e4d6099f494dc3e6b91ff4d",
+      "contentType": "image/jpeg",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/window-garden.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 9502,
+      "sha256": "835b58d46850b93351aa5a52a6e13e5f0104a97aca265ac874323628f15b8ebd",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/surfaces/wood-sorrel.png",
+      "status": 200,
+      "included": true,
+      "bytes": 370999,
+      "sha256": "1c440dc4f2e1fcc4bd18176a91d81d8091b67eeb241293a6e7db70204ea337db",
+      "contentType": "image/png",
+      "referencedBy": [
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/ThirdPersonController-BjaCiSHG.js",
+      "status": 200,
+      "included": true,
+      "bytes": 79441,
+      "sha256": "da59e4fcf922c2edd5bc1cb670be9815b328b2cdca32583f2b0a06de62ab37ce",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/VillageView-DXYtMAgH.js",
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/three-core-DAKr0Irx.js",
+      "status": 200,
+      "included": true,
+      "bytes": 267652,
+      "sha256": "771d6427ce04e571296ee87d130dae57af626c4ca26068999423620b2d28013c",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js",
+        "assets/three-renderer-DoaQo0MW.js",
+        "index.html"
+      ]
+    },
+    {
+      "path": "assets/three-renderer-DoaQo0MW.js",
+      "status": 200,
+      "included": true,
+      "bytes": 349220,
+      "sha256": "e0d28815cf95b49a95c26685fa2c91e10039dc990cbb999decefd23bc30858aa",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js",
+        "index.html"
+      ]
+    },
+    {
+      "path": "assets/title/snail-garden.webp",
+      "status": 200,
+      "included": true,
+      "bytes": 261974,
+      "sha256": "f4b18153fcfa9d68942133584b2c012cfce090d142f1169db2f25764bf80b5b8",
+      "contentType": "image/webp",
+      "referencedBy": [
+        "index.html",
+        "runtime-assembled path"
+      ]
+    },
+    {
+      "path": "assets/vegetation/canopy_oak.glb",
+      "status": 200,
+      "included": true,
+      "bytes": 2342448,
+      "sha256": "efa614a64b24a17046c37b3acaf1071b578c08a3e7e3649bdb4c1098e6596e68",
+      "contentType": "model/gltf-binary",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "assets/VillageView-DXYtMAgH.js",
+      "status": 200,
+      "included": true,
+      "bytes": 2434,
+      "sha256": "7f1c9bcce6a025fac4aa0ab39f435899859b8893147dd20bdf2b16094e7164c1",
+      "contentType": "application/javascript; charset=utf-8",
+      "referencedBy": [
+        "assets/index-D8J9B0Ml.js"
+      ]
+    },
+    {
+      "path": "index.html",
+      "status": 200,
+      "included": true,
+      "bytes": 1101,
+      "sha256": "be461dc767b750027f9f251fa8bc8245ace056cf455f61a8dc461b84602a4c61",
+      "contentType": "text/html; charset=utf-8",
+      "referencedBy": [
+        "origin entry"
+      ]
+    }
+  ]
+}
